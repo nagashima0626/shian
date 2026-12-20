@@ -1,0 +1,728 @@
+/* =========================================================
+   TOP ページ
+   ========================================================= */
+.top-hero {
+  position: relative;
+  padding-block: clamp(3rem, 7vw, 5.5rem) var(--section-space);
+}
+
+.top-hero__keyvisual {
+  position: relative;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+  overflow: hidden;
+  border: 1px solid var(--color-border-subtle);
+  background-color: var(--color-bg-sub);
+}
+
+.top-hero__eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.top-hero__title-hidden {
+  margin-bottom: 0;
+}
+
+.latest-release {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.latest-release__media {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  transition: border-color var(--duration-base) var(--ease-calm);
+}
+
+.latest-release__media:hover {
+  border-color: rgba(139, 159, 232, 0.55);
+}
+
+.latest-release__media:hover .media-frame__img {
+  transform: scale(1.03);
+}
+
+.latest-release__info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.latest-release__date {
+  font-family: var(--font-en);
+  font-size: var(--text-sm);
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-text-sub);
+}
+
+.latest-release__title {
+  font-size: clamp(1.75rem, 3.6vw, 2.75rem);
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  line-height: 1.3;
+  color: var(--color-text-main);
+}
+
+.latest-release__event {
+  font-size: var(--text-sm);
+  color: var(--color-text-sub);
+  letter-spacing: 0.04em;
+}
+
+.latest-release__actions {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.75rem;
+}
+
+.latest-release--empty {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.latest-release--empty .latest-release__media {
+  max-width: 480px;
+}
+
+.latest-release--empty__text {
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-sub);
+}
+
+@media (min-width: 840px) {
+  .latest-release,
+  .latest-release--empty {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+/* TOP ナビゲーション導線 */
+.top-links {
+  padding-block: clamp(2.5rem, 5vw, 4rem);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.top-links__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1px;
+  background-color: var(--color-border-subtle);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.top-link-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: 152px;
+  padding: clamp(1.75rem, 3vw, 2.5rem);
+  background-color: var(--color-bg-main);
+  transition: background-color var(--duration-base) var(--ease-calm);
+}
+
+.top-link-card:hover {
+  background-color: var(--color-bg-surface-hover);
+}
+
+.top-link-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.top-link-card__title {
+  font-family: var(--font-en);
+  font-size: var(--text-lg);
+  font-weight: 300;
+  letter-spacing: var(--tracking-widest);
+  color: var(--color-text-main);
+}
+
+.top-link-card__arrow {
+  color: var(--color-text-sub);
+  transition:
+    color var(--duration-fast) var(--ease-calm),
+    transform var(--duration-base) var(--ease-calm);
+}
+
+.top-link-card:hover .top-link-card__arrow {
+  color: var(--color-accent);
+  transform: translateX(4px);
+}
+
+.top-link-card__desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-sub);
+  letter-spacing: 0.03em;
+}
+
+@media (min-width: 768px) {
+  .top-links__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* =========================================================
+   INFO ページ
+   ========================================================= */
+.info-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-item {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem 2.5rem;
+  padding-block: clamp(1.75rem, 4vw, 2.5rem);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.info-item__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.info-item__date {
+  font-family: var(--font-en);
+  font-size: var(--text-sm);
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-accent);
+}
+
+.info-item__content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.info-item__title {
+  font-size: var(--text-lg);
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.03em;
+  color: var(--color-text-main);
+}
+
+.info-item__body {
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-sub);
+  white-space: pre-line;
+}
+
+.info-item__image {
+  max-width: 480px;
+  margin-top: 0.35rem;
+}
+
+.info-item__link {
+  margin-top: 0.25rem;
+  align-self: flex-start;
+}
+
+@media (min-width: 768px) {
+  .info-item {
+    grid-template-columns: 160px minmax(0, 1fr);
+  }
+}
+
+/* =========================================================
+   DISCOGRAPHY 一覧
+   ========================================================= */
+.discography-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem 2rem;
+}
+
+@media (min-width: 520px) {
+  .discography-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .discography-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3rem 2.25rem;
+  }
+}
+
+/* =========================================================
+   作品詳細ページ
+   ========================================================= */
+.release-detail__back {
+  margin-bottom: 2.25rem;
+}
+
+.release-detail__hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+
+.release-detail__jacket {
+  width: 100%;
+  max-width: 520px;
+}
+
+.release-detail__summary {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.release-detail__date {
+  font-family: var(--font-en);
+  font-size: var(--text-sm);
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-accent);
+}
+
+.release-detail__title {
+  font-size: var(--text-2xl);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 1.35;
+  color: var(--color-text-main);
+}
+
+.release-detail__meta-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.release-detail__meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
+  font-size: var(--text-sm);
+}
+
+.release-detail__meta-label {
+  min-width: 90px;
+  color: var(--color-text-sub);
+  letter-spacing: 0.05em;
+}
+
+.release-detail__meta-value {
+  color: var(--color-text-main);
+}
+
+.release-detail__description {
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-sub);
+  white-space: pre-line;
+}
+
+.release-detail__actions {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+.release-detail__sections {
+  margin-top: clamp(3rem, 6vw, 4.75rem);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 5vw, 4rem);
+  padding-top: clamp(2.25rem, 4vw, 3.25rem);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.track-list {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.track-list__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.95rem;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.track-list__main {
+  display: flex;
+  align-items: baseline;
+  gap: 1.15rem;
+  min-width: 0;
+}
+
+.track-list__num {
+  flex-shrink: 0;
+  width: 2ch;
+  font-family: var(--font-en);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wide);
+  color: var(--color-text-sub);
+}
+
+.track-list__title {
+  font-size: var(--text-base);
+  color: var(--color-text-main);
+  overflow-wrap: anywhere;
+}
+
+.track-list__link {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-en);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wide);
+  color: var(--color-text-sub);
+  transition:
+    color var(--duration-fast) var(--ease-calm),
+    border-color var(--duration-fast) var(--ease-calm),
+    background-color var(--duration-fast) var(--ease-calm);
+}
+
+.track-list__link:hover {
+  color: var(--color-text-main);
+  border-color: var(--color-accent);
+  background-color: var(--color-accent-soft);
+}
+
+.credit-list {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.credit-list__item {
+  display: grid;
+  grid-template-columns: minmax(110px, 38%) minmax(0, 1fr);
+  gap: 0.5rem 1.25rem;
+  padding-block: 0.8rem;
+  border-bottom: 1px solid var(--color-border-subtle);
+  font-size: var(--text-sm);
+}
+
+.credit-list__role {
+  font-family: var(--font-en);
+  letter-spacing: var(--tracking-wide);
+  color: var(--color-text-sub);
+}
+
+.credit-list__name {
+  color: var(--color-text-main);
+}
+
+@media (min-width: 840px) {
+  .release-detail__hero {
+    grid-template-columns: minmax(0, 460px) minmax(0, 1fr);
+  }
+
+  .release-detail__sections--split {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  }
+}
+
+/* =========================================================
+   BIOGRAPHY ページ
+   ========================================================= */
+.bio-content {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.5rem, 5vw, 4rem);
+  max-width: 820px;
+}
+
+.bio-image {
+  max-width: 680px;
+}
+
+.bio-summary {
+  font-size: var(--text-lg);
+  font-weight: 300;
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-main);
+  white-space: pre-line;
+}
+
+.bio-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.bio-section__heading {
+  font-size: var(--text-base);
+  font-weight: 400;
+  letter-spacing: var(--tracking-wide);
+  color: var(--color-accent);
+}
+
+.bio-section__body {
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-sub);
+  white-space: pre-line;
+}
+
+.bio-members {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.bio-member {
+  padding: 1.5rem;
+  border: 1px solid var(--color-border-subtle);
+  background-color: var(--color-bg-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.bio-member__name {
+  font-size: var(--text-lg);
+  font-weight: 400;
+  color: var(--color-text-main);
+}
+
+.bio-member__role {
+  font-family: var(--font-en);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-accent);
+}
+
+.bio-member__bio {
+  margin-top: 0.35rem;
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-sub);
+  white-space: pre-line;
+}
+
+@media (min-width: 680px) {
+  .bio-members__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+/* =========================================================
+   GOODS ページ
+   ========================================================= */
+.goods-shop-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+  padding: 1.5rem 1.75rem;
+  border: 1px solid var(--color-border-subtle);
+  background-color: var(--color-bg-surface);
+}
+
+.goods-shop-bar__text {
+  font-size: var(--text-sm);
+  color: var(--color-text-sub);
+}
+
+.goods-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem 2rem;
+}
+
+.goods-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.goods-card:hover .media-frame__img {
+  transform: scale(1.03);
+}
+
+.goods-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.goods-card__name {
+  font-size: var(--text-lg);
+  font-weight: 400;
+  color: var(--color-text-main);
+}
+
+.goods-card__price {
+  font-family: var(--font-en);
+  font-size: var(--text-sm);
+  letter-spacing: var(--tracking-wide);
+  color: var(--color-accent);
+}
+
+.goods-card__desc {
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-sub);
+  white-space: pre-line;
+}
+
+.goods-card__action {
+  margin-top: 0.5rem;
+  align-self: flex-start;
+}
+
+@media (min-width: 560px) {
+  .goods-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .goods-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* =========================================================
+   CONTACT ページ
+   ========================================================= */
+.contact-layout {
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.contact-block {
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--color-border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-block__label {
+  font-family: var(--font-en);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-widest);
+  color: var(--color-accent);
+}
+
+.contact-block__value {
+  font-size: var(--text-lg);
+  letter-spacing: 0.03em;
+  color: var(--color-text-main);
+  overflow-wrap: anywhere;
+}
+
+.contact-block__note {
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-sub);
+  white-space: pre-line;
+}
+
+.contact-social-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.contact-social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-en);
+  font-size: var(--text-base);
+  letter-spacing: var(--tracking-wide);
+  color: var(--color-text-main);
+  transition: color var(--duration-fast) var(--ease-calm);
+}
+
+.contact-social-link:hover {
+  color: var(--color-accent);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact-form__label {
+  font-size: var(--text-sm);
+  color: var(--color-text-sub);
+}
+
+.contact-form__input,
+.contact-form__textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: rgba(21, 30, 50, 0.55);
+  color: var(--color-text-main);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.6;
+  transition: border-color var(--duration-fast) var(--ease-calm);
+}
+
+.contact-form__input:focus,
+.contact-form__textarea:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.contact-form__textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+.contact-form__status {
+  font-size: var(--text-sm);
+  color: var(--color-text-sub);
+}

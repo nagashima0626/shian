@@ -1,0 +1,60 @@
+:root {
+  /* カラーパレット（一括変更用） */
+  --color-bg-main: #090D18;
+  --color-bg-sub: #151E32;
+  --color-text-main: #F3F4F8;
+  --color-text-sub: #9BAAC6;
+  --color-accent: #8B9FE8;
+  --color-border: #29334A;
+
+  /* 派生カラー */
+  --color-bg-header: rgba(9, 13, 24, 0.78);
+  --color-bg-header-solid: rgba(9, 13, 24, 0.94);
+  --color-bg-surface: rgba(21, 30, 50, 0.45);
+  --color-bg-surface-hover: rgba(21, 30, 50, 0.75);
+  --color-accent-soft: rgba(139, 159, 232, 0.14);
+  --color-border-subtle: rgba(41, 51, 74, 0.65);
+
+  /* フォント */
+  --font-en: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-ja: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+  --font-sans: var(--font-en), var(--font-ja);
+
+  /* タイポグラフィ */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.9375rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.5rem, 2.5vw, 2rem);
+  --text-3xl: clamp(1.85rem, 3.6vw, 2.65rem);
+
+  --leading-tight: 1.3;
+  --leading-normal: 1.75;
+  --leading-relaxed: 1.95;
+
+  --tracking-wide: 0.08em;
+  --tracking-wider: 0.14em;
+  --tracking-widest: 0.22em;
+
+  /* レイアウト・余白 */
+  --container-max: 1200px;
+  --container-padding: clamp(1.25rem, 4vw, 2.5rem);
+  --header-height: 76px;
+  --section-space: clamp(4.5rem, 9vw, 8rem);
+  --section-space-sm: clamp(2.5rem, 5vw, 4rem);
+  --radius-sm: 2px;
+  --radius-md: 4px;
+
+  /* モーション（控えめ・200〜400ms） */
+  --duration-fast: 220ms;
+  --duration-base: 320ms;
+  --duration-slow: 400ms;
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Z-index */
+  --z-bg: 0;
+  --z-content: 1;
+  --z-menu: 110;
+  --z-header: 120;
+}

@@ -1,0 +1,23 @@
+{
+  "siteName": "shian",
+  "siteDescription": "音楽ユニット「shian」の公式サイト。リリース作品や活動情報をお届けします。",
+  "siteUrl": "",
+  "ogImage": "",
+  "logo": {
+    "text": "shian",
+    "image": "",
+    "alt": "shian"
+  },
+  "keyvisual": {
+    "image": "",
+    "alt": "shian"
+  },
+  "contact": {
+    "email": "",
+    "note": "",
+    "formEnabled": false,
+    "formName": "contact"
+  },
+  "socialLinks": [],
+  "copyrightOwner": "shian"
+}
